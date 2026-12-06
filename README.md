@@ -7,4 +7,5 @@
 
 
 ## Other projects
-- [Article - Amazon VPC with servers in private subnets and NAT](https://medium.com/@nagaprasanna.kasu/project-amazon-vpc-with-servers-in-private-subnets-and-nat-dc15a092b297?sharedUserId=nagaprasanna.kasu)
+- [Amazon VPC with servers in private subnets and NAT](https://medium.com/@nagaprasanna.kasu/project-amazon-vpc-with-servers-in-private-subnets-and-nat-dc15a092b297?sharedUserId=nagaprasanna.kasu)
+- [Networking Fundamentals — AWS Networking]([https://medium.com/@nagaprasanna.kasu/networking-fundamentals-aws-networking-3c44dc335054?sharedUserId=nagaprasanna.kasu](https://medium.com/@nagaprasanna.kasu/networking-fundamentals-aws-networking-3c44dc335054?sharedUserId=nagaprasanna.kasu))
